@@ -1,0 +1,13 @@
+.env
+slurm-*.out
+__pychache__
+finetuning
+
+# Local files
+.DS_Store
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/
